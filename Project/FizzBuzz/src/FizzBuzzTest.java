@@ -16,4 +16,12 @@ public class FizzBuzzTest {
         assertEquals("Fizz", fb.convert(3));
         assertEquals("Fizz", fb.convert(6));
     }
+
+    @Test
+    void shouldReturnBuzzWhenDivisibleBy5() {
+        FizzBuzz fizzBuzz = new FizzBuzz();
+        assertEquals("Buzz", fizzBuzz.convert(5));
+        assertEquals("Buzz", fizzBuzz.convert(10));
+        assertEquals("Buzz", fizzBuzz.convert(100));
+    }
 }
