@@ -1,6 +1,9 @@
 public class FizzBuzz {
 
     public String convert(int number) {
+        if (isDivisibleBy3(number) && isDivisibleBy5(number)) {
+            return "FizzBuzz";
+        }
         if (isDivisibleBy3(number)) {
             return "Fizz";
         }
